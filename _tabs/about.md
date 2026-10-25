@@ -36,12 +36,11 @@ Please, check my Linkedin profile for the most up-to-date information regarding 
 #### 🤖 AI Security
 * The SecOps Group: [Certified AI/ML Pentester (C-AI/MLPen)]({{baseurl}}/assets/certs/2026/C-AI_MLPen.pdf)
 * TCM Security: [Practical AI Pentest Associate](https://www.credential.net/80c17eba-4e06-4f75-b9d3-3fd1398a220e)
-* Tryhackme: [AI Security](https://tryhackme.com/certificate/THM-QDHJ9X8LOS)
-* [Learn Prompting]({{baseurl}}/labs/learnprompting.html): Completed 11 modules related to AI prompting
 
 #### 🤝 AI Ethics
+* Bluedot: [The Future of AI](https://bluedot.org/certification?id=recjvwPB75BAPFX5G)
 * UNESCO: [Global MOOC on the Ethics of AI](https://www.coursera.org/account/accomplishments/verify/VRDNJYO1Y1A4)
-* University of Helsinki: [Ethics of AI](https://certificates.mooc.fi/validate/npm65j6e4d9)
+* University of Helsinki: [Ethics of AI](https://certificates.mooc.fi/validate/npm65j6e4d9), [AI and Discrimination](https://courses.mooc.fi/certificates/validate/83t4xjqsw2ppkbz), [AI and Justice](https://courses.mooc.fi/certificates/validate/4hk22hbcngkzacx), [AI and Democracy](https://courses.mooc.fi/certificates/validate/nuui4gebrtdxjqd)
 
 #### 👾 Cybersecurity
 
