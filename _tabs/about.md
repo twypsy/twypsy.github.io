@@ -39,7 +39,7 @@ Please, check my Linkedin profile for the most up-to-date information regarding 
 
 #### 🤝 AI Ethics
 * Bluedot: [The Future of AI](https://bluedot.org/certification?id=recjvwPB75BAPFX5G)
-* UNESCO: [Global MOOC on the Ethics of AI](https://www.coursera.org/account/accomplishments/verify/VRDNJYO1Y1A4)
+* UNESCO: [Global MOOC on the Ethics of AI](https://www.coursera.org/account/accomplishments/verify/VRDNJYO1Y1A4), [AI Justice and the Rule of Law](https://certify.sbs.ox.ac.uk/ce7bc152-5e94-4c2a-81c9-dce5ab08d733#acc.cwL5XC9Q)
 * University of Helsinki: [Ethics of AI](https://certificates.mooc.fi/validate/npm65j6e4d9), [Society](https://courses.mooc.fi/certificates/validate/6p9iyenpcmw3wmh), [Discrimination](https://courses.mooc.fi/certificates/validate/83t4xjqsw2ppkbz), [Justice](https://courses.mooc.fi/certificates/validate/4hk22hbcngkzacx), [Democracy](https://courses.mooc.fi/certificates/validate/nuui4gebrtdxjqd), [One Health](https://courses.mooc.fi/certificates/validate/iiwezxx6etxa2zr), [Privacy](https://courses.mooc.fi/certificates/validate/qncjytizfiwpqwv), [Disinformation](https://courses.mooc.fi/certificates/validate/jmjbg2vmw64wtq9)
 
 #### 👾 Cybersecurity
