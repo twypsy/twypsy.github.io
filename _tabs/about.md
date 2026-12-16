@@ -61,9 +61,9 @@ Please, check my Linkedin profile for the most up-to-date information regarding 
 
 * [Pentesterlab](https://pentesterlab.com/profile/twypsy): Over 700 exercises completed with a focus on Web Hacking and Security Code Review.
 
-* [Hackthebox Academy]({{baseurl}}/labs/htb-academy.html): Completed 72 modules, including 1 certification.
+* [Portswigger Academy]({{baseurl}}/labs/img/portswigger-ranking.png): Completed 279 labs, being ranked 84 as of December 2026.
 
-* [Portswigger Academy](https://portswigger.net/web-security/hall-of-fame): Ranked among the top 50 in PortSwigger’s Hall of Fame (#31) as of August 2025.
+* [Hackthebox Academy]({{baseurl}}/labs/htb-academy.html): Completed 72 modules, including 1 certification.
 
 * [APISec University]({{baseurl}}/labs/apisec.html): Completed 17 API security modules.
 
